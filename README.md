@@ -1,0 +1,2 @@
+# oraclex
+trading partner
