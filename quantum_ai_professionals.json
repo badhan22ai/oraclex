@@ -1,0 +1,1273 @@
+{
+  "generated_at": "2026-01-05T07:54:30.662354",
+  "summary": {
+    "total_search_combinations": 152,
+    "platforms_covered": 8,
+    "keyword_categories": 3,
+    "total_keywords": 19
+  },
+  "search_guide": [
+    {
+      "category": "quantum",
+      "keyword": "quantum engineer",
+      "platform": "LinkedIn",
+      "search_url": "https://www.linkedin.com/search/results/people/?keywords=quantum+engineer",
+      "notes": "Use Boolean search: (quantum OR AI) AND engineer"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum engineer",
+      "platform": "GitHub",
+      "search_url": "https://github.com/search?q=quantum+engineer",
+      "notes": "Search by repos, code, or users with quantum/AI keywords"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum engineer",
+      "platform": "ResearchGate",
+      "search_url": "https://www.researchgate.net/search/researcher?q=quantum+engineer",
+      "notes": "Academic researchers with publications"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum engineer",
+      "platform": "Google Scholar",
+      "search_url": "https://scholar.google.com/scholar?q=quantum+engineer",
+      "notes": "Search by author or publication topic"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum engineer",
+      "platform": "ORCID",
+      "search_url": "https://orcid.org/orcid-search/search?searchQuery=quantum+engineer",
+      "notes": "Researcher identifiers with verified profiles"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum engineer",
+      "platform": "StackOverflow",
+      "search_url": "https://stackoverflow.com/users?search=quantum+engineer",
+      "notes": "Search by tags: quantum-computing, machine-learning, AI"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum engineer",
+      "platform": "Kaggle",
+      "search_url": "https://www.kaggle.com/search?q=quantum+engineer",
+      "notes": "Data scientists and ML practitioners"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum engineer",
+      "platform": "AngelList",
+      "search_url": "https://wellfound.com/search?query=quantum+engineer",
+      "notes": "Startup professionals and founders"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum scientist",
+      "platform": "LinkedIn",
+      "search_url": "https://www.linkedin.com/search/results/people/?keywords=quantum+scientist",
+      "notes": "Use Boolean search: (quantum OR AI) AND engineer"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum scientist",
+      "platform": "GitHub",
+      "search_url": "https://github.com/search?q=quantum+scientist",
+      "notes": "Search by repos, code, or users with quantum/AI keywords"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum scientist",
+      "platform": "ResearchGate",
+      "search_url": "https://www.researchgate.net/search/researcher?q=quantum+scientist",
+      "notes": "Academic researchers with publications"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum scientist",
+      "platform": "Google Scholar",
+      "search_url": "https://scholar.google.com/scholar?q=quantum+scientist",
+      "notes": "Search by author or publication topic"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum scientist",
+      "platform": "ORCID",
+      "search_url": "https://orcid.org/orcid-search/search?searchQuery=quantum+scientist",
+      "notes": "Researcher identifiers with verified profiles"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum scientist",
+      "platform": "StackOverflow",
+      "search_url": "https://stackoverflow.com/users?search=quantum+scientist",
+      "notes": "Search by tags: quantum-computing, machine-learning, AI"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum scientist",
+      "platform": "Kaggle",
+      "search_url": "https://www.kaggle.com/search?q=quantum+scientist",
+      "notes": "Data scientists and ML practitioners"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum scientist",
+      "platform": "AngelList",
+      "search_url": "https://wellfound.com/search?query=quantum+scientist",
+      "notes": "Startup professionals and founders"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum data scientist",
+      "platform": "LinkedIn",
+      "search_url": "https://www.linkedin.com/search/results/people/?keywords=quantum+data+scientist",
+      "notes": "Use Boolean search: (quantum OR AI) AND engineer"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum data scientist",
+      "platform": "GitHub",
+      "search_url": "https://github.com/search?q=quantum+data+scientist",
+      "notes": "Search by repos, code, or users with quantum/AI keywords"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum data scientist",
+      "platform": "ResearchGate",
+      "search_url": "https://www.researchgate.net/search/researcher?q=quantum+data+scientist",
+      "notes": "Academic researchers with publications"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum data scientist",
+      "platform": "Google Scholar",
+      "search_url": "https://scholar.google.com/scholar?q=quantum+data+scientist",
+      "notes": "Search by author or publication topic"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum data scientist",
+      "platform": "ORCID",
+      "search_url": "https://orcid.org/orcid-search/search?searchQuery=quantum+data+scientist",
+      "notes": "Researcher identifiers with verified profiles"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum data scientist",
+      "platform": "StackOverflow",
+      "search_url": "https://stackoverflow.com/users?search=quantum+data+scientist",
+      "notes": "Search by tags: quantum-computing, machine-learning, AI"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum data scientist",
+      "platform": "Kaggle",
+      "search_url": "https://www.kaggle.com/search?q=quantum+data+scientist",
+      "notes": "Data scientists and ML practitioners"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum data scientist",
+      "platform": "AngelList",
+      "search_url": "https://wellfound.com/search?query=quantum+data+scientist",
+      "notes": "Startup professionals and founders"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum computing specialist",
+      "platform": "LinkedIn",
+      "search_url": "https://www.linkedin.com/search/results/people/?keywords=quantum+computing+specialist",
+      "notes": "Use Boolean search: (quantum OR AI) AND engineer"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum computing specialist",
+      "platform": "GitHub",
+      "search_url": "https://github.com/search?q=quantum+computing+specialist",
+      "notes": "Search by repos, code, or users with quantum/AI keywords"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum computing specialist",
+      "platform": "ResearchGate",
+      "search_url": "https://www.researchgate.net/search/researcher?q=quantum+computing+specialist",
+      "notes": "Academic researchers with publications"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum computing specialist",
+      "platform": "Google Scholar",
+      "search_url": "https://scholar.google.com/scholar?q=quantum+computing+specialist",
+      "notes": "Search by author or publication topic"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum computing specialist",
+      "platform": "ORCID",
+      "search_url": "https://orcid.org/orcid-search/search?searchQuery=quantum+computing+specialist",
+      "notes": "Researcher identifiers with verified profiles"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum computing specialist",
+      "platform": "StackOverflow",
+      "search_url": "https://stackoverflow.com/users?search=quantum+computing+specialist",
+      "notes": "Search by tags: quantum-computing, machine-learning, AI"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum computing specialist",
+      "platform": "Kaggle",
+      "search_url": "https://www.kaggle.com/search?q=quantum+computing+specialist",
+      "notes": "Data scientists and ML practitioners"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum computing specialist",
+      "platform": "AngelList",
+      "search_url": "https://wellfound.com/search?query=quantum+computing+specialist",
+      "notes": "Startup professionals and founders"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum field theory",
+      "platform": "LinkedIn",
+      "search_url": "https://www.linkedin.com/search/results/people/?keywords=quantum+field+theory",
+      "notes": "Use Boolean search: (quantum OR AI) AND engineer"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum field theory",
+      "platform": "GitHub",
+      "search_url": "https://github.com/search?q=quantum+field+theory",
+      "notes": "Search by repos, code, or users with quantum/AI keywords"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum field theory",
+      "platform": "ResearchGate",
+      "search_url": "https://www.researchgate.net/search/researcher?q=quantum+field+theory",
+      "notes": "Academic researchers with publications"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum field theory",
+      "platform": "Google Scholar",
+      "search_url": "https://scholar.google.com/scholar?q=quantum+field+theory",
+      "notes": "Search by author or publication topic"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum field theory",
+      "platform": "ORCID",
+      "search_url": "https://orcid.org/orcid-search/search?searchQuery=quantum+field+theory",
+      "notes": "Researcher identifiers with verified profiles"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum field theory",
+      "platform": "StackOverflow",
+      "search_url": "https://stackoverflow.com/users?search=quantum+field+theory",
+      "notes": "Search by tags: quantum-computing, machine-learning, AI"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum field theory",
+      "platform": "Kaggle",
+      "search_url": "https://www.kaggle.com/search?q=quantum+field+theory",
+      "notes": "Data scientists and ML practitioners"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum field theory",
+      "platform": "AngelList",
+      "search_url": "https://wellfound.com/search?query=quantum+field+theory",
+      "notes": "Startup professionals and founders"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum researcher",
+      "platform": "LinkedIn",
+      "search_url": "https://www.linkedin.com/search/results/people/?keywords=quantum+researcher",
+      "notes": "Use Boolean search: (quantum OR AI) AND engineer"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum researcher",
+      "platform": "GitHub",
+      "search_url": "https://github.com/search?q=quantum+researcher",
+      "notes": "Search by repos, code, or users with quantum/AI keywords"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum researcher",
+      "platform": "ResearchGate",
+      "search_url": "https://www.researchgate.net/search/researcher?q=quantum+researcher",
+      "notes": "Academic researchers with publications"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum researcher",
+      "platform": "Google Scholar",
+      "search_url": "https://scholar.google.com/scholar?q=quantum+researcher",
+      "notes": "Search by author or publication topic"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum researcher",
+      "platform": "ORCID",
+      "search_url": "https://orcid.org/orcid-search/search?searchQuery=quantum+researcher",
+      "notes": "Researcher identifiers with verified profiles"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum researcher",
+      "platform": "StackOverflow",
+      "search_url": "https://stackoverflow.com/users?search=quantum+researcher",
+      "notes": "Search by tags: quantum-computing, machine-learning, AI"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum researcher",
+      "platform": "Kaggle",
+      "search_url": "https://www.kaggle.com/search?q=quantum+researcher",
+      "notes": "Data scientists and ML practitioners"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum researcher",
+      "platform": "AngelList",
+      "search_url": "https://wellfound.com/search?query=quantum+researcher",
+      "notes": "Startup professionals and founders"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum software engineer",
+      "platform": "LinkedIn",
+      "search_url": "https://www.linkedin.com/search/results/people/?keywords=quantum+software+engineer",
+      "notes": "Use Boolean search: (quantum OR AI) AND engineer"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum software engineer",
+      "platform": "GitHub",
+      "search_url": "https://github.com/search?q=quantum+software+engineer",
+      "notes": "Search by repos, code, or users with quantum/AI keywords"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum software engineer",
+      "platform": "ResearchGate",
+      "search_url": "https://www.researchgate.net/search/researcher?q=quantum+software+engineer",
+      "notes": "Academic researchers with publications"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum software engineer",
+      "platform": "Google Scholar",
+      "search_url": "https://scholar.google.com/scholar?q=quantum+software+engineer",
+      "notes": "Search by author or publication topic"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum software engineer",
+      "platform": "ORCID",
+      "search_url": "https://orcid.org/orcid-search/search?searchQuery=quantum+software+engineer",
+      "notes": "Researcher identifiers with verified profiles"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum software engineer",
+      "platform": "StackOverflow",
+      "search_url": "https://stackoverflow.com/users?search=quantum+software+engineer",
+      "notes": "Search by tags: quantum-computing, machine-learning, AI"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum software engineer",
+      "platform": "Kaggle",
+      "search_url": "https://www.kaggle.com/search?q=quantum+software+engineer",
+      "notes": "Data scientists and ML practitioners"
+    },
+    {
+      "category": "quantum",
+      "keyword": "quantum software engineer",
+      "platform": "AngelList",
+      "search_url": "https://wellfound.com/search?query=quantum+software+engineer",
+      "notes": "Startup professionals and founders"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI engineer",
+      "platform": "LinkedIn",
+      "search_url": "https://www.linkedin.com/search/results/people/?keywords=AI+engineer",
+      "notes": "Use Boolean search: (quantum OR AI) AND engineer"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI engineer",
+      "platform": "GitHub",
+      "search_url": "https://github.com/search?q=AI+engineer",
+      "notes": "Search by repos, code, or users with quantum/AI keywords"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI engineer",
+      "platform": "ResearchGate",
+      "search_url": "https://www.researchgate.net/search/researcher?q=AI+engineer",
+      "notes": "Academic researchers with publications"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI engineer",
+      "platform": "Google Scholar",
+      "search_url": "https://scholar.google.com/scholar?q=AI+engineer",
+      "notes": "Search by author or publication topic"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI engineer",
+      "platform": "ORCID",
+      "search_url": "https://orcid.org/orcid-search/search?searchQuery=AI+engineer",
+      "notes": "Researcher identifiers with verified profiles"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI engineer",
+      "platform": "StackOverflow",
+      "search_url": "https://stackoverflow.com/users?search=AI+engineer",
+      "notes": "Search by tags: quantum-computing, machine-learning, AI"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI engineer",
+      "platform": "Kaggle",
+      "search_url": "https://www.kaggle.com/search?q=AI+engineer",
+      "notes": "Data scientists and ML practitioners"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI engineer",
+      "platform": "AngelList",
+      "search_url": "https://wellfound.com/search?query=AI+engineer",
+      "notes": "Startup professionals and founders"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI developer",
+      "platform": "LinkedIn",
+      "search_url": "https://www.linkedin.com/search/results/people/?keywords=AI+developer",
+      "notes": "Use Boolean search: (quantum OR AI) AND engineer"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI developer",
+      "platform": "GitHub",
+      "search_url": "https://github.com/search?q=AI+developer",
+      "notes": "Search by repos, code, or users with quantum/AI keywords"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI developer",
+      "platform": "ResearchGate",
+      "search_url": "https://www.researchgate.net/search/researcher?q=AI+developer",
+      "notes": "Academic researchers with publications"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI developer",
+      "platform": "Google Scholar",
+      "search_url": "https://scholar.google.com/scholar?q=AI+developer",
+      "notes": "Search by author or publication topic"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI developer",
+      "platform": "ORCID",
+      "search_url": "https://orcid.org/orcid-search/search?searchQuery=AI+developer",
+      "notes": "Researcher identifiers with verified profiles"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI developer",
+      "platform": "StackOverflow",
+      "search_url": "https://stackoverflow.com/users?search=AI+developer",
+      "notes": "Search by tags: quantum-computing, machine-learning, AI"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI developer",
+      "platform": "Kaggle",
+      "search_url": "https://www.kaggle.com/search?q=AI+developer",
+      "notes": "Data scientists and ML practitioners"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI developer",
+      "platform": "AngelList",
+      "search_url": "https://wellfound.com/search?query=AI+developer",
+      "notes": "Startup professionals and founders"
+    },
+    {
+      "category": "ai",
+      "keyword": "machine learning engineer",
+      "platform": "LinkedIn",
+      "search_url": "https://www.linkedin.com/search/results/people/?keywords=machine+learning+engineer",
+      "notes": "Use Boolean search: (quantum OR AI) AND engineer"
+    },
+    {
+      "category": "ai",
+      "keyword": "machine learning engineer",
+      "platform": "GitHub",
+      "search_url": "https://github.com/search?q=machine+learning+engineer",
+      "notes": "Search by repos, code, or users with quantum/AI keywords"
+    },
+    {
+      "category": "ai",
+      "keyword": "machine learning engineer",
+      "platform": "ResearchGate",
+      "search_url": "https://www.researchgate.net/search/researcher?q=machine+learning+engineer",
+      "notes": "Academic researchers with publications"
+    },
+    {
+      "category": "ai",
+      "keyword": "machine learning engineer",
+      "platform": "Google Scholar",
+      "search_url": "https://scholar.google.com/scholar?q=machine+learning+engineer",
+      "notes": "Search by author or publication topic"
+    },
+    {
+      "category": "ai",
+      "keyword": "machine learning engineer",
+      "platform": "ORCID",
+      "search_url": "https://orcid.org/orcid-search/search?searchQuery=machine+learning+engineer",
+      "notes": "Researcher identifiers with verified profiles"
+    },
+    {
+      "category": "ai",
+      "keyword": "machine learning engineer",
+      "platform": "StackOverflow",
+      "search_url": "https://stackoverflow.com/users?search=machine+learning+engineer",
+      "notes": "Search by tags: quantum-computing, machine-learning, AI"
+    },
+    {
+      "category": "ai",
+      "keyword": "machine learning engineer",
+      "platform": "Kaggle",
+      "search_url": "https://www.kaggle.com/search?q=machine+learning+engineer",
+      "notes": "Data scientists and ML practitioners"
+    },
+    {
+      "category": "ai",
+      "keyword": "machine learning engineer",
+      "platform": "AngelList",
+      "search_url": "https://wellfound.com/search?query=machine+learning+engineer",
+      "notes": "Startup professionals and founders"
+    },
+    {
+      "category": "ai",
+      "keyword": "deep learning engineer",
+      "platform": "LinkedIn",
+      "search_url": "https://www.linkedin.com/search/results/people/?keywords=deep+learning+engineer",
+      "notes": "Use Boolean search: (quantum OR AI) AND engineer"
+    },
+    {
+      "category": "ai",
+      "keyword": "deep learning engineer",
+      "platform": "GitHub",
+      "search_url": "https://github.com/search?q=deep+learning+engineer",
+      "notes": "Search by repos, code, or users with quantum/AI keywords"
+    },
+    {
+      "category": "ai",
+      "keyword": "deep learning engineer",
+      "platform": "ResearchGate",
+      "search_url": "https://www.researchgate.net/search/researcher?q=deep+learning+engineer",
+      "notes": "Academic researchers with publications"
+    },
+    {
+      "category": "ai",
+      "keyword": "deep learning engineer",
+      "platform": "Google Scholar",
+      "search_url": "https://scholar.google.com/scholar?q=deep+learning+engineer",
+      "notes": "Search by author or publication topic"
+    },
+    {
+      "category": "ai",
+      "keyword": "deep learning engineer",
+      "platform": "ORCID",
+      "search_url": "https://orcid.org/orcid-search/search?searchQuery=deep+learning+engineer",
+      "notes": "Researcher identifiers with verified profiles"
+    },
+    {
+      "category": "ai",
+      "keyword": "deep learning engineer",
+      "platform": "StackOverflow",
+      "search_url": "https://stackoverflow.com/users?search=deep+learning+engineer",
+      "notes": "Search by tags: quantum-computing, machine-learning, AI"
+    },
+    {
+      "category": "ai",
+      "keyword": "deep learning engineer",
+      "platform": "Kaggle",
+      "search_url": "https://www.kaggle.com/search?q=deep+learning+engineer",
+      "notes": "Data scientists and ML practitioners"
+    },
+    {
+      "category": "ai",
+      "keyword": "deep learning engineer",
+      "platform": "AngelList",
+      "search_url": "https://wellfound.com/search?query=deep+learning+engineer",
+      "notes": "Startup professionals and founders"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI researcher",
+      "platform": "LinkedIn",
+      "search_url": "https://www.linkedin.com/search/results/people/?keywords=AI+researcher",
+      "notes": "Use Boolean search: (quantum OR AI) AND engineer"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI researcher",
+      "platform": "GitHub",
+      "search_url": "https://github.com/search?q=AI+researcher",
+      "notes": "Search by repos, code, or users with quantum/AI keywords"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI researcher",
+      "platform": "ResearchGate",
+      "search_url": "https://www.researchgate.net/search/researcher?q=AI+researcher",
+      "notes": "Academic researchers with publications"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI researcher",
+      "platform": "Google Scholar",
+      "search_url": "https://scholar.google.com/scholar?q=AI+researcher",
+      "notes": "Search by author or publication topic"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI researcher",
+      "platform": "ORCID",
+      "search_url": "https://orcid.org/orcid-search/search?searchQuery=AI+researcher",
+      "notes": "Researcher identifiers with verified profiles"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI researcher",
+      "platform": "StackOverflow",
+      "search_url": "https://stackoverflow.com/users?search=AI+researcher",
+      "notes": "Search by tags: quantum-computing, machine-learning, AI"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI researcher",
+      "platform": "Kaggle",
+      "search_url": "https://www.kaggle.com/search?q=AI+researcher",
+      "notes": "Data scientists and ML practitioners"
+    },
+    {
+      "category": "ai",
+      "keyword": "AI researcher",
+      "platform": "AngelList",
+      "search_url": "https://wellfound.com/search?query=AI+researcher",
+      "notes": "Startup professionals and founders"
+    },
+    {
+      "category": "ai",
+      "keyword": "data scientist",
+      "platform": "LinkedIn",
+      "search_url": "https://www.linkedin.com/search/results/people/?keywords=data+scientist",
+      "notes": "Use Boolean search: (quantum OR AI) AND engineer"
+    },
+    {
+      "category": "ai",
+      "keyword": "data scientist",
+      "platform": "GitHub",
+      "search_url": "https://github.com/search?q=data+scientist",
+      "notes": "Search by repos, code, or users with quantum/AI keywords"
+    },
+    {
+      "category": "ai",
+      "keyword": "data scientist",
+      "platform": "ResearchGate",
+      "search_url": "https://www.researchgate.net/search/researcher?q=data+scientist",
+      "notes": "Academic researchers with publications"
+    },
+    {
+      "category": "ai",
+      "keyword": "data scientist",
+      "platform": "Google Scholar",
+      "search_url": "https://scholar.google.com/scholar?q=data+scientist",
+      "notes": "Search by author or publication topic"
+    },
+    {
+      "category": "ai",
+      "keyword": "data scientist",
+      "platform": "ORCID",
+      "search_url": "https://orcid.org/orcid-search/search?searchQuery=data+scientist",
+      "notes": "Researcher identifiers with verified profiles"
+    },
+    {
+      "category": "ai",
+      "keyword": "data scientist",
+      "platform": "StackOverflow",
+      "search_url": "https://stackoverflow.com/users?search=data+scientist",
+      "notes": "Search by tags: quantum-computing, machine-learning, AI"
+    },
+    {
+      "category": "ai",
+      "keyword": "data scientist",
+      "platform": "Kaggle",
+      "search_url": "https://www.kaggle.com/search?q=data+scientist",
+      "notes": "Data scientists and ML practitioners"
+    },
+    {
+      "category": "ai",
+      "keyword": "data scientist",
+      "platform": "AngelList",
+      "search_url": "https://wellfound.com/search?query=data+scientist",
+      "notes": "Startup professionals and founders"
+    },
+    {
+      "category": "ai",
+      "keyword": "ML engineer",
+      "platform": "LinkedIn",
+      "search_url": "https://www.linkedin.com/search/results/people/?keywords=ML+engineer",
+      "notes": "Use Boolean search: (quantum OR AI) AND engineer"
+    },
+    {
+      "category": "ai",
+      "keyword": "ML engineer",
+      "platform": "GitHub",
+      "search_url": "https://github.com/search?q=ML+engineer",
+      "notes": "Search by repos, code, or users with quantum/AI keywords"
+    },
+    {
+      "category": "ai",
+      "keyword": "ML engineer",
+      "platform": "ResearchGate",
+      "search_url": "https://www.researchgate.net/search/researcher?q=ML+engineer",
+      "notes": "Academic researchers with publications"
+    },
+    {
+      "category": "ai",
+      "keyword": "ML engineer",
+      "platform": "Google Scholar",
+      "search_url": "https://scholar.google.com/scholar?q=ML+engineer",
+      "notes": "Search by author or publication topic"
+    },
+    {
+      "category": "ai",
+      "keyword": "ML engineer",
+      "platform": "ORCID",
+      "search_url": "https://orcid.org/orcid-search/search?searchQuery=ML+engineer",
+      "notes": "Researcher identifiers with verified profiles"
+    },
+    {
+      "category": "ai",
+      "keyword": "ML engineer",
+      "platform": "StackOverflow",
+      "search_url": "https://stackoverflow.com/users?search=ML+engineer",
+      "notes": "Search by tags: quantum-computing, machine-learning, AI"
+    },
+    {
+      "category": "ai",
+      "keyword": "ML engineer",
+      "platform": "Kaggle",
+      "search_url": "https://www.kaggle.com/search?q=ML+engineer",
+      "notes": "Data scientists and ML practitioners"
+    },
+    {
+      "category": "ai",
+      "keyword": "ML engineer",
+      "platform": "AngelList",
+      "search_url": "https://wellfound.com/search?query=ML+engineer",
+      "notes": "Startup professionals and founders"
+    },
+    {
+      "category": "finance",
+      "keyword": "quantitative analyst",
+      "platform": "LinkedIn",
+      "search_url": "https://www.linkedin.com/search/results/people/?keywords=quantitative+analyst",
+      "notes": "Use Boolean search: (quantum OR AI) AND engineer"
+    },
+    {
+      "category": "finance",
+      "keyword": "quantitative analyst",
+      "platform": "GitHub",
+      "search_url": "https://github.com/search?q=quantitative+analyst",
+      "notes": "Search by repos, code, or users with quantum/AI keywords"
+    },
+    {
+      "category": "finance",
+      "keyword": "quantitative analyst",
+      "platform": "ResearchGate",
+      "search_url": "https://www.researchgate.net/search/researcher?q=quantitative+analyst",
+      "notes": "Academic researchers with publications"
+    },
+    {
+      "category": "finance",
+      "keyword": "quantitative analyst",
+      "platform": "Google Scholar",
+      "search_url": "https://scholar.google.com/scholar?q=quantitative+analyst",
+      "notes": "Search by author or publication topic"
+    },
+    {
+      "category": "finance",
+      "keyword": "quantitative analyst",
+      "platform": "ORCID",
+      "search_url": "https://orcid.org/orcid-search/search?searchQuery=quantitative+analyst",
+      "notes": "Researcher identifiers with verified profiles"
+    },
+    {
+      "category": "finance",
+      "keyword": "quantitative analyst",
+      "platform": "StackOverflow",
+      "search_url": "https://stackoverflow.com/users?search=quantitative+analyst",
+      "notes": "Search by tags: quantum-computing, machine-learning, AI"
+    },
+    {
+      "category": "finance",
+      "keyword": "quantitative analyst",
+      "platform": "Kaggle",
+      "search_url": "https://www.kaggle.com/search?q=quantitative+analyst",
+      "notes": "Data scientists and ML practitioners"
+    },
+    {
+      "category": "finance",
+      "keyword": "quantitative analyst",
+      "platform": "AngelList",
+      "search_url": "https://wellfound.com/search?query=quantitative+analyst",
+      "notes": "Startup professionals and founders"
+    },
+    {
+      "category": "finance",
+      "keyword": "algorithmic trader",
+      "platform": "LinkedIn",
+      "search_url": "https://www.linkedin.com/search/results/people/?keywords=algorithmic+trader",
+      "notes": "Use Boolean search: (quantum OR AI) AND engineer"
+    },
+    {
+      "category": "finance",
+      "keyword": "algorithmic trader",
+      "platform": "GitHub",
+      "search_url": "https://github.com/search?q=algorithmic+trader",
+      "notes": "Search by repos, code, or users with quantum/AI keywords"
+    },
+    {
+      "category": "finance",
+      "keyword": "algorithmic trader",
+      "platform": "ResearchGate",
+      "search_url": "https://www.researchgate.net/search/researcher?q=algorithmic+trader",
+      "notes": "Academic researchers with publications"
+    },
+    {
+      "category": "finance",
+      "keyword": "algorithmic trader",
+      "platform": "Google Scholar",
+      "search_url": "https://scholar.google.com/scholar?q=algorithmic+trader",
+      "notes": "Search by author or publication topic"
+    },
+    {
+      "category": "finance",
+      "keyword": "algorithmic trader",
+      "platform": "ORCID",
+      "search_url": "https://orcid.org/orcid-search/search?searchQuery=algorithmic+trader",
+      "notes": "Researcher identifiers with verified profiles"
+    },
+    {
+      "category": "finance",
+      "keyword": "algorithmic trader",
+      "platform": "StackOverflow",
+      "search_url": "https://stackoverflow.com/users?search=algorithmic+trader",
+      "notes": "Search by tags: quantum-computing, machine-learning, AI"
+    },
+    {
+      "category": "finance",
+      "keyword": "algorithmic trader",
+      "platform": "Kaggle",
+      "search_url": "https://www.kaggle.com/search?q=algorithmic+trader",
+      "notes": "Data scientists and ML practitioners"
+    },
+    {
+      "category": "finance",
+      "keyword": "algorithmic trader",
+      "platform": "AngelList",
+      "search_url": "https://wellfound.com/search?query=algorithmic+trader",
+      "notes": "Startup professionals and founders"
+    },
+    {
+      "category": "finance",
+      "keyword": "financial engineer",
+      "platform": "LinkedIn",
+      "search_url": "https://www.linkedin.com/search/results/people/?keywords=financial+engineer",
+      "notes": "Use Boolean search: (quantum OR AI) AND engineer"
+    },
+    {
+      "category": "finance",
+      "keyword": "financial engineer",
+      "platform": "GitHub",
+      "search_url": "https://github.com/search?q=financial+engineer",
+      "notes": "Search by repos, code, or users with quantum/AI keywords"
+    },
+    {
+      "category": "finance",
+      "keyword": "financial engineer",
+      "platform": "ResearchGate",
+      "search_url": "https://www.researchgate.net/search/researcher?q=financial+engineer",
+      "notes": "Academic researchers with publications"
+    },
+    {
+      "category": "finance",
+      "keyword": "financial engineer",
+      "platform": "Google Scholar",
+      "search_url": "https://scholar.google.com/scholar?q=financial+engineer",
+      "notes": "Search by author or publication topic"
+    },
+    {
+      "category": "finance",
+      "keyword": "financial engineer",
+      "platform": "ORCID",
+      "search_url": "https://orcid.org/orcid-search/search?searchQuery=financial+engineer",
+      "notes": "Researcher identifiers with verified profiles"
+    },
+    {
+      "category": "finance",
+      "keyword": "financial engineer",
+      "platform": "StackOverflow",
+      "search_url": "https://stackoverflow.com/users?search=financial+engineer",
+      "notes": "Search by tags: quantum-computing, machine-learning, AI"
+    },
+    {
+      "category": "finance",
+      "keyword": "financial engineer",
+      "platform": "Kaggle",
+      "search_url": "https://www.kaggle.com/search?q=financial+engineer",
+      "notes": "Data scientists and ML practitioners"
+    },
+    {
+      "category": "finance",
+      "keyword": "financial engineer",
+      "platform": "AngelList",
+      "search_url": "https://wellfound.com/search?query=financial+engineer",
+      "notes": "Startup professionals and founders"
+    },
+    {
+      "category": "finance",
+      "keyword": "quant developer",
+      "platform": "LinkedIn",
+      "search_url": "https://www.linkedin.com/search/results/people/?keywords=quant+developer",
+      "notes": "Use Boolean search: (quantum OR AI) AND engineer"
+    },
+    {
+      "category": "finance",
+      "keyword": "quant developer",
+      "platform": "GitHub",
+      "search_url": "https://github.com/search?q=quant+developer",
+      "notes": "Search by repos, code, or users with quantum/AI keywords"
+    },
+    {
+      "category": "finance",
+      "keyword": "quant developer",
+      "platform": "ResearchGate",
+      "search_url": "https://www.researchgate.net/search/researcher?q=quant+developer",
+      "notes": "Academic researchers with publications"
+    },
+    {
+      "category": "finance",
+      "keyword": "quant developer",
+      "platform": "Google Scholar",
+      "search_url": "https://scholar.google.com/scholar?q=quant+developer",
+      "notes": "Search by author or publication topic"
+    },
+    {
+      "category": "finance",
+      "keyword": "quant developer",
+      "platform": "ORCID",
+      "search_url": "https://orcid.org/orcid-search/search?searchQuery=quant+developer",
+      "notes": "Researcher identifiers with verified profiles"
+    },
+    {
+      "category": "finance",
+      "keyword": "quant developer",
+      "platform": "StackOverflow",
+      "search_url": "https://stackoverflow.com/users?search=quant+developer",
+      "notes": "Search by tags: quantum-computing, machine-learning, AI"
+    },
+    {
+      "category": "finance",
+      "keyword": "quant developer",
+      "platform": "Kaggle",
+      "search_url": "https://www.kaggle.com/search?q=quant+developer",
+      "notes": "Data scientists and ML practitioners"
+    },
+    {
+      "category": "finance",
+      "keyword": "quant developer",
+      "platform": "AngelList",
+      "search_url": "https://wellfound.com/search?query=quant+developer",
+      "notes": "Startup professionals and founders"
+    },
+    {
+      "category": "finance",
+      "keyword": "trading strategist",
+      "platform": "LinkedIn",
+      "search_url": "https://www.linkedin.com/search/results/people/?keywords=trading+strategist",
+      "notes": "Use Boolean search: (quantum OR AI) AND engineer"
+    },
+    {
+      "category": "finance",
+      "keyword": "trading strategist",
+      "platform": "GitHub",
+      "search_url": "https://github.com/search?q=trading+strategist",
+      "notes": "Search by repos, code, or users with quantum/AI keywords"
+    },
+    {
+      "category": "finance",
+      "keyword": "trading strategist",
+      "platform": "ResearchGate",
+      "search_url": "https://www.researchgate.net/search/researcher?q=trading+strategist",
+      "notes": "Academic researchers with publications"
+    },
+    {
+      "category": "finance",
+      "keyword": "trading strategist",
+      "platform": "Google Scholar",
+      "search_url": "https://scholar.google.com/scholar?q=trading+strategist",
+      "notes": "Search by author or publication topic"
+    },
+    {
+      "category": "finance",
+      "keyword": "trading strategist",
+      "platform": "ORCID",
+      "search_url": "https://orcid.org/orcid-search/search?searchQuery=trading+strategist",
+      "notes": "Researcher identifiers with verified profiles"
+    },
+    {
+      "category": "finance",
+      "keyword": "trading strategist",
+      "platform": "StackOverflow",
+      "search_url": "https://stackoverflow.com/users?search=trading+strategist",
+      "notes": "Search by tags: quantum-computing, machine-learning, AI"
+    },
+    {
+      "category": "finance",
+      "keyword": "trading strategist",
+      "platform": "Kaggle",
+      "search_url": "https://www.kaggle.com/search?q=trading+strategist",
+      "notes": "Data scientists and ML practitioners"
+    },
+    {
+      "category": "finance",
+      "keyword": "trading strategist",
+      "platform": "AngelList",
+      "search_url": "https://wellfound.com/search?query=trading+strategist",
+      "notes": "Startup professionals and founders"
+    }
+  ],
+  "profile_examples": [
+    {
+      "name": "Search LinkedIn for: 'quantum engineer'",
+      "title": "Quantum Software Engineer",
+      "platform": "LinkedIn",
+      "keywords": [
+        "quantum computing",
+        "Qiskit",
+        "quantum algorithms"
+      ],
+      "likely_companies": [
+        "IBM Quantum",
+        "Google Quantum AI",
+        "Rigetti",
+        "IonQ",
+        "D-Wave"
+      ],
+      "profile_type": "Quantum Engineer"
+    },
+    {
+      "name": "Search ResearchGate for: 'quantum field theory'",
+      "title": "Quantum Physicist / Researcher",
+      "platform": "ResearchGate / Google Scholar",
+      "keywords": [
+        "QFT",
+        "quantum field theory",
+        "theoretical physics"
+      ],
+      "likely_institutions": [
+        "MIT",
+        "Stanford",
+        "Caltech",
+        "Perimeter Institute",
+        "CERN"
+      ],
+      "profile_type": "Quantum Scientist"
+    },
+    {
+      "name": "Search GitHub for: 'quantum computing'",
+      "title": "Quantum Software Developer",
+      "platform": "GitHub",
+      "keywords": [
+        "quantum algorithms",
+        "Cirq",
+        "quantum simulation"
+      ],
+      "likely_projects": [
+        "quantum ML",
+        "VQE",
+        "QAOA"
+      ],
+      "profile_type": "Quantum Developer"
+    },
+    {
+      "name": "Search LinkedIn for: 'AI engineer machine learning'",
+      "title": "AI/ML Engineer",
+      "platform": "LinkedIn",
+      "keywords": [
+        "deep learning",
+        "neural networks",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "likely_companies": [
+        "Google",
+        "Meta",
+        "Microsoft",
+        "Amazon",
+        "NVIDIA",
+        "OpenAI"
+      ],
+      "profile_type": "AI Engineer"
+    },
+    {
+      "name": "Search Kaggle for: 'data scientist'",
+      "title": "Data Scientist / ML Practitioner",
+      "platform": "Kaggle",
+      "keywords": [
+        "machine learning",
+        "data science",
+        "competitions"
+      ],
+      "likely_skills": [
+        "Python",
+        "R",
+        "deep learning",
+        "feature engineering"
+      ],
+      "profile_type": "Data Scientist"
+    },
+    {
+      "name": "Search GitHub for: 'AI developer deep learning'",
+      "title": "AI Developer",
+      "platform": "GitHub",
+      "keywords": [
+        "AI",
+        "transformers",
+        "LLM",
+        "computer vision"
+      ],
+      "likely_projects": [
+        "AI applications",
+        "model training",
+        "MLOps"
+      ],
+      "profile_type": "AI Developer"
+    },
+    {
+      "name": "Search LinkedIn for: 'quantitative analyst algorithmic trading'",
+      "title": "Quantitative Analyst",
+      "platform": "LinkedIn",
+      "keywords": [
+        "algorithmic trading",
+        "financial modeling",
+        "risk analysis"
+      ],
+      "likely_companies": [
+        "Jane Street",
+        "Two Sigma",
+        "Citadel",
+        "DE Shaw",
+        "Renaissance Technologies"
+      ],
+      "profile_type": "Quant Analyst"
+    },
+    {
+      "name": "Search LinkedIn for: 'financial engineer quant developer'",
+      "title": "Quantitative Developer",
+      "platform": "LinkedIn",
+      "keywords": [
+        "Python",
+        "C++",
+        "trading systems",
+        "backtesting"
+      ],
+      "likely_background": [
+        "CS + Finance",
+        "Applied Math",
+        "Physics"
+      ],
+      "profile_type": "Quant Developer"
+    },
+    {
+      "name": "Search LinkedIn for: 'quantum computing machine learning'",
+      "title": "Quantum Machine Learning Researcher",
+      "platform": "LinkedIn / ResearchGate",
+      "keywords": [
+        "quantum ML",
+        "quantum algorithms",
+        "machine learning",
+        "optimization"
+      ],
+      "fit_for_project": "PERFECT - Combines quantum + AI expertise",
+      "likely_companies": [
+        "IBM",
+        "Google",
+        "Microsoft Quantum",
+        "Xanadu",
+        "Zapata Computing"
+      ],
+      "profile_type": "Quantum ML Specialist"
+    },
+    {
+      "name": "Search LinkedIn for: 'quantum computing finance'",
+      "title": "Quantum Finance Researcher",
+      "platform": "LinkedIn / Academia",
+      "keywords": [
+        "quantum finance",
+        "portfolio optimization",
+        "quantum algorithms"
+      ],
+      "fit_for_project": "EXCELLENT - Quantum + Finance background",
+      "likely_institutions": [
+        "Universities with quantum finance programs",
+        "Goldman Sachs",
+        "JPMorgan Quantum"
+      ],
+      "profile_type": "Quantum Finance Expert"
+    },
+    {
+      "name": "Search LinkedIn/GitHub for: 'AI algorithmic trading'",
+      "title": "AI Trading Strategist",
+      "platform": "LinkedIn / GitHub",
+      "keywords": [
+        "algorithmic trading",
+        "machine learning",
+        "AI strategies"
+      ],
+      "fit_for_project": "STRONG - AI + Trading experience",
+      "likely_companies": [
+        "Hedge funds",
+        "Prop trading firms",
+        "Fintech startups"
+      ],
+      "profile_type": "AI Trading Specialist"
+    }
+  ],
+  "use_case": "Quantum Trading Strategy Portal - Combining quantum theory + AI + cloud quantum computing access"
+}

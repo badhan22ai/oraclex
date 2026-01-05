@@ -1,0 +1,52 @@
+[
+  {
+    "medicine": "ACTEMRA 200MG 10ML 1'S",
+    "active_ingredient": "tocilizumab",
+    "uom": "EA",
+    "sources": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "medicine": "ACTEMRA 400MG 20ML 1'S",
+    "active_ingredient": "tocilizumab",
+    "uom": "EA",
+    "sources": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "medicine": "ACTEMRA 80MG 4ML 1'S",
+    "active_ingredient": "tocilizumab",
+    "uom": "EA",
+    "sources": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "medicine": "AVSOLA 100MG VIAL 1/BX",
+    "active_ingredient": "infliximab",
+    "uom": "EA",
+    "sources": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "medicine": "BENLYSTA INJECTION 120MG 1/EACH",
+    "active_ingredient": "belimumab",
+    "uom": "EA",
+    "sources": [
+      null,
+      null,
+      null
+    ]
+  }
+]
