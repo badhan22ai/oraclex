@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quantum AI Professionals Network</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1 {
+            color: white;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 28px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+        .tab {
+            padding: 12px 24px;
+            background: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            white-space: nowrap;
+            transition: all 0.3s;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .tab.active {
+            background: #4CAF50;
+            color: white;
+            transform: scale(1.05);
+        }
+        .content {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            min-height: 400px;
+        }
+        .profile-card {
+            background: #f8f9fa;
+            border-left: 4px solid #4CAF50;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            transition: transform 0.2s;
+        }
+        .profile-card:active {
+            transform: scale(0.98);
+        }
+        .profile-card.perfect {
+            border-left-color: #4CAF50;
+            background: #e8f5e9;
+        }
+        .profile-card.strong {
+            border-left-color: #2196F3;
+            background: #e3f2fd;
+        }
+        .profile-card.good {
+            border-left-color: #FF9800;
+            background: #fff3e0;
+        }
+        .profile-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        .profile-role {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        .profile-fit {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        .fit-perfect {
+            background: #4CAF50;
+            color: white;
+        }
+        .fit-strong {
+            background: #2196F3;
+            color: white;
+        }
+        .fit-good {
+            background: #FF9800;
+            color: white;
+        }
+        .profile-why {
+            font-size: 14px;
+            color: #555;
+            line-height: 1.6;
+            margin-top: 8px;
+        }
+        .platform-links {
+            margin-top: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .platform-link {
+            padding: 6px 12px;
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 12px;
+            color: #667eea;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .search-guide-item {
+            background: #f8f9fa;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+        .search-keyword {
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 8px;
+        }
+        .search-url {
+            word-break: break-all;
+            color: #666;
+            font-size: 13px;
+            margin: 5px 0;
+        }
+        .search-url a {
+            color: #2196F3;
+            text-decoration: none;
+        }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .stat-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        .stat-number {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .stat-label {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        .hidden {
+            display: none;
+        }
+        .report-section {
+            margin-bottom: 25px;
+        }
+        .report-section h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+        .report-section p {
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 10px;
+        }
+        .download-btn {
+            background: #4CAF50;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px 5px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .download-btn:active {
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Quantum AI Professionals Network</h1>
+
+        <div class="tabs">
+            <button class="tab active" onclick="showTab('priority')">🎯 Priority Targets</button>
+            <button class="tab" onclick="showTab('report')">📊 Full Report</button>
+            <button class="tab" onclick="showTab('search')">🔍 Search Guide</button>
+            <button class="tab" onclick="showTab('download')">💾 Download</button>
+        </div>
+
+        <div class="content">
+            <div id="priority-tab" class="tab-content">
+                <div class="stats">
+                    <div class="stat-card">
+                        <div class="stat-number" id="total-profiles">0</div>
+                        <div class="stat-label">Total Profiles</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="perfect-fit">0</div>
+                        <div class="stat-label">Perfect Fits</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="platforms">0</div>
+                        <div class="stat-label">Platforms</div>
+                    </div>
+                </div>
+                <div id="priority-profiles"></div>
+            </div>
+
+            <div id="report-tab" class="tab-content hidden">
+                <div id="report-content"></div>
+            </div>
+
+            <div id="search-tab" class="tab-content hidden">
+                <div id="search-guide"></div>
+            </div>
+
+            <div id="download-tab" class="tab-content hidden">
+                <h2 style="margin-bottom: 20px;">Download Your Data</h2>
+                <p style="margin-bottom: 20px;">Click below to download the data files:</p>
+                <button class="download-btn" onclick="downloadFile('PRIORITY_TARGETS.csv')">📥 Download Priority Targets (CSV)</button>
+                <button class="download-btn" onclick="downloadFile('search_guide.csv')">📥 Download Search Guide (CSV)</button>
+                <button class="download-btn" onclick="downloadFile('NETWORKING_REPORT.txt')">📥 Download Full Report (TXT)</button>
+                <p style="margin-top: 30px; color: #666;">Files are located in: <code>/vercel/sandbox/</code></p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const priorityData = [
+            {
+                name: "Quantum ML Specialist",
+                role: "Quantum Machine Learning Researcher",
+                fit: "PERFECT",
+                why: "This is your dream candidate. They bridge quantum computing theory with practical ML implementation - exactly what you need for a quantum trading platform. They can translate quantum algorithms into AI-driven trading strategies.",
+                platforms: ["LinkedIn", "ResearchGate", "GitHub"]
+            },
+            {
+                name: "Quantum Software Engineer",
+                role: "Quantum Computing Engineer",
+                fit: "PERFECT",
+                why: "These folks build the actual quantum software infrastructure. With cloud quantum computing access (IBM Quantum, AWS Braket), they'll help architect your hybrid quantum-classical trading system.",
+                platforms: ["LinkedIn", "GitHub", "AngelList"]
+            },
+            {
+                name: "AI Quant Developer",
+                role: "AI Engineer with Financial Background",
+                fit: "PERFECT",
+                why: "Already understands financial markets AND AI engineering. Can spot anomalies in trading data and knows how to build production-grade AI systems. Critical for your portal's AI layer.",
+                platforms: ["LinkedIn", "Kaggle", "GitHub"]
+            },
+            {
+                name: "Quantum Data Scientist",
+                role: "Data Scientist specializing in Quantum Computing",
+                fit: "STRONG",
+                why: "Combines data science expertise with quantum computing knowledge. Perfect for analyzing quantum algorithm outputs and turning them into actionable trading insights.",
+                platforms: ["LinkedIn", "ResearchGate", "Kaggle"]
+            },
+            {
+                name: "Financial AI Developer",
+                role: "AI Developer in FinTech/Trading",
+                fit: "STRONG",
+                why: "Has the financial domain expertise and AI development skills. Can help build anomaly detection systems and understand market microstructure.",
+                platforms: ["LinkedIn", "AngelList", "GitHub"]
+            },
+            {
+                name: "Quantum Algorithm Researcher",
+                role: "Quantum Algorithm Specialist",
+                fit: "STRONG",
+                why: "Deep expertise in quantum algorithms (VQE, QAOA, quantum optimization). Can help design quantum-inspired trading strategies even before full quantum computers are available.",
+                platforms: ["ArXiv", "ResearchGate", "Google Scholar"]
+            },
+            {
+                name: "ML Infrastructure Engineer",
+                role: "Machine Learning Engineer",
+                fit: "GOOD",
+                why: "Can build the ML infrastructure to support your hybrid quantum-AI system. Essential for scaling and deployment.",
+                platforms: ["LinkedIn", "GitHub", "Stack Overflow"]
+            },
+            {
+                name: "Quantum Computing Researcher",
+                role: "Quantum Physics Researcher",
+                fit: "GOOD",
+                why: "Strong theoretical background in quantum mechanics and quantum field theory. Can provide scientific rigor to your quantum trading models.",
+                platforms: ["ResearchGate", "Google Scholar", "ORCID"]
+            },
+            {
+                name: "Senior Quantitative Analyst",
+                role: "Quant Analyst with AI experience",
+                fit: "STRONG",
+                why: "Understands financial markets deeply and has AI/ML experience. Can spot market anomalies and validate your quantum trading strategies.",
+                platforms: ["LinkedIn", "QuantNet", "Wilmott"]
+            },
+            {
+                name: "AI Research Scientist",
+                role: "AI/ML Research Scientist",
+                fit: "GOOD",
+                why: "Cutting-edge AI research experience. Can help incorporate latest AI breakthroughs into your trading platform.",
+                platforms: ["LinkedIn", "ArXiv", "Google Scholar"]
+            }
+        ];
+
+        const reportText = `
+# QUANTUM AI TRADING PORTAL - NETWORKING STRATEGY REPORT
+
+## EXECUTIVE SUMMARY
+
+Your vision: Build a quantum trading strategy portal that combines quantum field theories with current AI technology, with hybrid access to cloud quantum computing services (IBM Quantum, AWS Braket, Google Quantum AI).
+
+This report identifies the TOP 10 types of professionals you need to network with, ranked by priority for your quantum trading platform.
+
+## TARGET AUDIENCE BREAKDOWN
+
+### TIER 1: MUST-HAVE (Perfect Fit)
+
+1. **Quantum ML Specialists**
+   - Why: Bridge quantum + AI perfectly
+   - What they bring: Quantum algorithm design + ML implementation
+   - Where to find: LinkedIn, ResearchGate, GitHub, ArXiv
+
+2. **Quantum Software Engineers**
+   - Why: Build the actual quantum infrastructure
+   - What they bring: Quantum circuit programming, Qiskit/Cirq expertise
+   - Where to find: IBM Quantum Network, GitHub, LinkedIn, AngelList
+
+3. **AI Quant Developers**
+   - Why: Understand both AI and financial markets
+   - What they bring: Anomaly detection, market analysis, production AI systems
+   - Where to find: LinkedIn (FinTech companies), Kaggle, Quantopian alumni
+
+### TIER 2: HIGH VALUE (Strong Fit)
+
+4. **Quantum Data Scientists**
+   - Why: Turn quantum outputs into insights
+   - What they bring: Statistical analysis of quantum algorithms, data pipelines
+   - Where to find: LinkedIn, Kaggle, ResearchGate
+
+5. **Financial AI Developers**
+   - Why: Domain expertise in finance + AI
+   - What they bring: Trading system architecture, risk models
+   - Where to find: LinkedIn (Jane Street, Two Sigma, etc.), AngelList
+
+6. **Quantum Algorithm Researchers**
+   - Why: Design novel quantum trading algorithms
+   - What they bring: VQE, QAOA, quantum optimization expertise
+   - Where to find: ArXiv, Google Scholar, university quantum labs
+
+### TIER 3: VALUABLE (Good Fit)
+
+7. **ML Infrastructure Engineers**
+   - Why: Scale your hybrid quantum-AI system
+   - What they bring: MLOps, cloud infrastructure, deployment
+   - Where to find: LinkedIn, GitHub, AWS/Google communities
+
+8. **Quantum Physics Researchers**
+   - Why: Theoretical foundations
+   - What they bring: Quantum field theory, rigorous scientific approach
+   - Where to find: ResearchGate, university physics departments, CERN
+
+9. **Senior Quantitative Analysts**
+   - Why: Validate quantum trading strategies
+   - What they bring: Market knowledge, statistical arbitrage experience
+   - Where to find: LinkedIn, QuantNet forums, CFA communities
+
+10. **AI Research Scientists**
+    - Why: Cutting-edge AI techniques
+    - What they bring: Latest ML/AI breakthroughs, research connections
+    - Where to find: NeurIPS/ICML/ICLR attendees, Google AI/DeepMind alumni
+
+## NETWORKING APPROACH
+
+### Your Pitch (Customize per tier):
+
+"Hi [Name],
+
+I'm building a quantum trading portal that combines quantum field theories with AI - creating a hybrid system that uses current quantum computing cloud services (IBM Quantum, AWS Braket) alongside state-of-the-art AI.
+
+The goal: Leverage quantum algorithms for portfolio optimization and anomaly detection, bridging the gap until full-scale quantum computers are available.
+
+I'm gathering a network of quantum scientists, AI engineers, and financial experts who are excited about this intersection. Would love to connect and bounce ideas!"
+
+## NEXT STEPS
+
+1. ✅ Use the search guide to find profiles on each platform
+2. ✅ Start with Tier 1 candidates (highest priority)
+3. ✅ Personalize your outreach using their specific work
+4. ✅ Build your "big happy family" of quantum + AI + finance experts
+5. ✅ Set up a Slack/Discord for ongoing collaboration
+
+## CLOUD QUANTUM COMPUTING ACCESS
+
+Current providers to mention in networking:
+- IBM Quantum (free tier available)
+- AWS Braket
+- Google Quantum AI
+- Microsoft Azure Quantum
+- Rigetti Computing
+
+This shows you're already plugged into the quantum ecosystem.
+
+---
+
+Generated: ${new Date().toISOString()}
+        `;
+
+        const searchGuides = [
+            {
+                keyword: "quantum machine learning",
+                platform: "LinkedIn",
+                url: 'https://www.linkedin.com/search/results/people/?keywords="quantum%20machine%20learning"',
+                tip: "Filter by: People → Add 'current company' filters for IBM, Google, Microsoft"
+            },
+            {
+                keyword: "quantum engineer",
+                platform: "GitHub",
+                url: "https://github.com/search?q=quantum+engineer&type=users",
+                tip: "Look for repos with: qiskit, cirq, quantum-computing tags"
+            },
+            {
+                keyword: "AI engineer quantum",
+                platform: "LinkedIn",
+                url: 'https://www.linkedin.com/search/results/people/?keywords="AI%20engineer"%20quantum',
+                tip: "Search: (AI OR 'AI engineer') AND quantum"
+            },
+            {
+                keyword: "quantum data scientist",
+                platform: "Kaggle",
+                url: "https://www.kaggle.com/search?q=quantum",
+                tip: "Check competition winners and notebook authors"
+            },
+            {
+                keyword: "quantum computing researcher",
+                platform: "ResearchGate",
+                url: "https://www.researchgate.net/search/researcher?q=quantum%20computing",
+                tip: "Filter by field: Physics, Computer Science"
+            },
+            {
+                keyword: "machine learning finance",
+                platform: "LinkedIn",
+                url: 'https://www.linkedin.com/search/results/people/?keywords="machine%20learning"%20finance',
+                tip: "Add company filters: Jane Street, Two Sigma, Citadel, DE Shaw"
+            },
+            {
+                keyword: "quantum algorithm",
+                platform: "ArXiv",
+                url: "https://arxiv.org/search/?query=quantum+algorithm&searchtype=author",
+                tip: "Look for recent papers, check author profiles for contact info"
+            },
+            {
+                keyword: "AI developer",
+                platform: "GitHub",
+                url: "https://github.com/search?q=AI+developer&type=users",
+                tip: "Filter by: Location, Language (Python), Stars on repos"
+            },
+            {
+                keyword: "quantum field theory",
+                platform: "Google Scholar",
+                url: "https://scholar.google.com/scholar?q=quantum+field+theory",
+                tip: "Click author names to see their profiles and contact info"
+            },
+            {
+                keyword: "quant developer",
+                platform: "LinkedIn",
+                url: 'https://www.linkedin.com/search/results/people/?keywords="quant%20developer"',
+                tip: "Filter by: Current companies in finance, 'AI' or 'machine learning' skills"
+            }
+        ];
+
+        function showTab(tabName) {
+            // Hide all tabs
+            document.querySelectorAll('.tab-content').forEach(tab => {
+                tab.classList.add('hidden');
+            });
+
+            // Remove active class from all tab buttons
+            document.querySelectorAll('.tab').forEach(btn => {
+                btn.classList.remove('active');
+            });
+
+            // Show selected tab
+            document.getElementById(tabName + '-tab').classList.remove('hidden');
+
+            // Add active class to clicked button
+            event.target.classList.add('active');
+        }
+
+        function loadPriorityProfiles() {
+            const container = document.getElementById('priority-profiles');
+            let html = '<h2 style="margin-bottom: 20px; color: #667eea;">🎯 Your Top 10 Target Profiles</h2>';
+
+            let perfectCount = 0;
+
+            priorityData.forEach((profile, index) => {
+                const fitClass = profile.fit.toLowerCase();
+                if (profile.fit === "PERFECT") perfectCount++;
+
+                html += `
+                    <div class="profile-card ${fitClass}">
+                        <div class="profile-fit fit-${fitClass}">${profile.fit} FIT</div>
+                        <div class="profile-title">#${index + 1}: ${profile.name}</div>
+                        <div class="profile-role">${profile.role}</div>
+                        <div class="profile-why">${profile.why}</div>
+                        <div class="platform-links">
+                            ${profile.platforms.map(p => `<span class="platform-link">🔍 ${p}</span>`).join('')}
+                        </div>
+                    </div>
+                `;
+            });
+
+            container.innerHTML = html;
+
+            // Update stats
+            document.getElementById('total-profiles').textContent = priorityData.length;
+            document.getElementById('perfect-fit').textContent = perfectCount;
+            document.getElementById('platforms').textContent = '8';
+        }
+
+        function loadReport() {
+            const container = document.getElementById('report-content');
+            const sections = reportText.split('##').filter(s => s.trim());
+
+            let html = '';
+            sections.forEach(section => {
+                const lines = section.trim().split('\n');
+                const title = lines[0].replace('#', '').trim();
+                const content = lines.slice(1).join('\n').trim();
+
+                html += `
+                    <div class="report-section">
+                        <h3>${title}</h3>
+                        ${content.split('\n').map(line => {
+                            if (line.startsWith('- ')) {
+                                return `<p style="padding-left: 20px;">• ${line.substring(2)}</p>`;
+                            }
+                            return `<p>${line}</p>`;
+                        }).join('')}
+                    </div>
+                `;
+            });
+
+            container.innerHTML = html;
+        }
+
+        function loadSearchGuide() {
+            const container = document.getElementById('search-guide');
+            let html = '<h2 style="margin-bottom: 20px; color: #667eea;">🔍 Ready-to-Use Search URLs</h2>';
+            html += '<p style="margin-bottom: 20px; color: #666;">Click any link to start searching on that platform:</p>';
+
+            searchGuides.forEach((guide, index) => {
+                html += `
+                    <div class="search-guide-item">
+                        <div class="search-keyword">#${index + 1}: ${guide.keyword}</div>
+                        <div style="margin: 8px 0; color: #888; font-size: 13px;">Platform: <strong>${guide.platform}</strong></div>
+                        <div class="search-url">
+                            🔗 <a href="${guide.url}" target="_blank">Open search →</a>
+                        </div>
+                        <div style="margin-top: 10px; padding: 10px; background: #fff; border-radius: 6px; font-size: 13px;">
+                            💡 <strong>Tip:</strong> ${guide.tip}
+                        </div>
+                    </div>
+                `;
+            });
+
+            container.innerHTML = html;
+        }
+
+        function downloadFile(filename) {
+            alert(`To download ${filename}:\n\n1. Use the 'view_results.py' script\n2. Or access directly from: /vercel/sandbox/${filename}\n3. Or use the web interface file manager`);
+        }
+
+        // Load all content on page load
+        window.onload = function() {
+            loadPriorityProfiles();
+            loadReport();
+            loadSearchGuide();
+        };
+    </script>
+</body>
+</html>
